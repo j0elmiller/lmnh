@@ -456,7 +456,7 @@
 			repositoryURL = "https://github.com/sindresorhus/KeyboardShortcuts.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 2.0.0;
+				minimumVersion = 3.0.1;
 			};
 		};
 		D2CF0E75AB78A43355B157D2 /* XCRemoteSwiftPackageReference "WhisperKit" */ = {
